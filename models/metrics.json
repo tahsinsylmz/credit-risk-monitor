@@ -1,0 +1,10 @@
+{
+  "logistic_regression": {
+    "auc": 0.7197,
+    "gini": 0.4395
+  },
+  "lightgbm": {
+    "auc": 0.6448,
+    "gini": 0.2896
+  }
+}
